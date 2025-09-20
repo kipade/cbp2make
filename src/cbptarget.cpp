@@ -81,7 +81,7 @@ CString CBuildTarget::AutoFilePrefix(const CPlatform::OS_Type OS)
     case CBuildTarget::ttConsoleExecutable: { return ""; }
     case CBuildTarget::ttExecutable:        { return ""; }
     case CBuildTarget::ttStaticLibrary:     { return "lib"; }
-    case CBuildTarget::ttDynamicLibrary:    { return ""; }
+    case CBuildTarget::ttDynamicLibrary:    { return "lib"; }
     case CBuildTarget::ttNative:            { return ""; }
     case CBuildTarget::ttCommands:          { return ""; }
     //case CBuildTarget::tt: { break; }
