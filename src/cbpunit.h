@@ -45,6 +45,7 @@ class CBuildUnit
   CString FileName(void) const { return m_FileName; }
   CString Extension(void) const;
   bool BelongToTarget(const CString& TargetName);
+  int GetTargetsCount() const { return m_Targets.GetCount(); }
   CString CompilerVariable(void) const { return m_CompilerVariable; }
   bool DoCompile(void) const { return m_DoCompile; }
   bool DoLink(void) const { return m_DoLink; }

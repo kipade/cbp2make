@@ -85,7 +85,8 @@ void CBuildUnit::Read(const TiXmlElement *UnitRoot)
    }
    if ((value = (char *)option->Attribute("target")))
    {
-    m_Targets.Insert(value);
+    if(strcmp(value, "<{~None~}>"))
+        m_Targets.Insert(value);
    }
    if ((value = (char *)option->Attribute("weight")))
    {

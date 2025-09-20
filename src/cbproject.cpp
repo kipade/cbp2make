@@ -304,7 +304,14 @@ void CCodeBlocksProject::Read(const TiXmlElement *ProjectRoot)
     if (strcmp(unit->Value(),"Unit")) break;
     CBuildUnit *build_unit = new CBuildUnit();
     build_unit->Read(unit);
-    m_Units.push_back(build_unit);
+    if(build_unit->GetTargetsCount() > 0)
+    {
+        m_Units.push_back(build_unit);
+    }
+    else
+    {
+        delete build_unit;
+    }
    }
    _unit = (TiXmlNode *)_project->IterateChildren(_unit);
   } // unit
